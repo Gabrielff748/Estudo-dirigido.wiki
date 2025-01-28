@@ -1,5 +1,5 @@
 ```
-Tutor do projeto: Gabriel 
+# _Tutor do projeto:_ Gabriel 
 
-Colaborador 1: Mario
+## **Colaborador 1:** Mario
 ```
